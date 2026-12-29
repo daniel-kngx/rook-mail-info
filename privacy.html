@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="How the private Rook Mail installation accesses, uses, stores and shares authorized email data.">
+  <meta name="theme-color" content="#101114"><meta name="referrer" content="no-referrer">
+  <title>Privacy — Rook Mail</title>
+  <link rel="icon" href="assets/rook.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="Rook Mail home"><img src="assets/rook.svg" alt="" width="34" height="34">Rook Mail</a><nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav></header>
+  <main class="document" id="main">
+    <p class="eyebrow">Data access and owner control</p>
+    <h1>Privacy</h1>
+    <p class="lede">Rook is a private email client operated for one owner. This notice describes the application’s data handling and the separate choices involved in connecting mail, enabling local assistance, and granting agent access.</p>
+    <p class="review-note">Effective December 29, 2026 · Applies to this private, single-owner Rook Mail installation.</p>
+    <ul class="anchor-list" aria-label="Privacy topics"><li><a href="#access">Data accessed</a></li><li><a href="#processing">AI and agents</a></li><li><a href="#control">Retention and control</a></li></ul>
+    <section id="access"><h2>1. Data accessed and why</h2>
+      <p>For accounts deliberately connected by the owner, Rook accesses the mailbox identity and the email data needed for its enabled features. This can include message identifiers, headers, subjects, senders, recipients, dates, labels, message bodies, attachment metadata and requested attachment content.</p>
+      <p>Rook uses this information to display and search mail, synchronize mailbox state, show conversations, prepare drafts, and maintain source-linked requests and outcomes. Contacts shown in Rook may be derived from email participants; this does not imply access to an entire separate contacts service.</p>
+      <p>New connections start with newly arriving mail. The installation and account boundaries restrict what earlier content Rook can make available; organization and AI processing do not override those boundaries.</p>
+    </section>
+    <section><h2>2. Google account permissions</h2>
+      <p>Google authorization is handled by Google. Rook stores the resulting authorization credentials; it does not collect the owner’s Google password.</p>
+      <ul>
+        <li><strong>Reading:</strong> permits mailbox identification and access to eligible email and related metadata for the mail client.</li>
+        <li><strong>Mailbox changes, when authorized:</strong> support actions such as labels, Archive and Trash, and supported provider-draft workflows.</li>
+        <li><strong>Sending, when authorized:</strong> supports owner-confirmed outgoing messages and the enabled draft workflow. An agent cannot approve its own send.</li>
+      </ul>
+      <p>The consent screen identifies the requested access. Rook’s application controls still restrict what it does after a provider grant is approved. Reconnecting an existing account preserves the application permissions recorded for that account.</p>
+    </section>
+    <section><h2>3. Storage and safeguards</h2>
+      <p>Retained messages, search data, drafts, outcomes and activity are stored on the owner-controlled host. Provider credentials are encrypted at rest by Rook; its backup tool also creates encrypted backups with a separately managed key.</p>
+      <p><strong>The ordinary mailbox database is not encrypted by the application.</strong> Its protection depends on the host’s operating-system access controls and any disk encryption configured by the operator. This notice does not claim end-to-end encryption of email or that all local copies are encrypted.</p>
+      <p>Trusted-device offline features can keep selected mail and drafts in browser storage. Those copies depend on the device and browser’s security. The owner controls device access and must account for local and backup copies when removing data.</p>
+      <p>Owner authentication, account-scoped access and approval checks protect application operations. No safeguard is a promise of uninterrupted availability or absolute security.</p>
+    </section>
+    <section id="processing"><h2>4. Local processing and optional agents</h2>
+      <p>Rook can use local rules to propose outcomes and watch retained conversations for replies. Optional built-in AI assistance uses a configured local model, bounded source context and usage limits. It has no automatic cloud-model fallback.</p>
+      <p>Built-in AI access is a separate processing choice. Its output is an interpretation to review, not a verified fact, a confirmed commitment or permission to act. Source changes and permission changes can invalidate a proposal.</p>
+      <p><strong>Separately authorized agents are a different boundary.</strong> The owner can grant an integration such as Gideon/Hermes access to selected accounts for limited reading and preparation. The authorized agent can receive mail text and metadata and may process them in its own runtime or model service outside Rook’s local host. The owner must review that integration’s processing and retention before granting access.</p>
+      <p>Agent grants are scoped, expiring and revocable. They do not provide mailbox credentials or unrestricted administrative access. Outgoing messages still require the owner’s final confirmation in Rook. Other dedicated workflows require their own applicable authorization.</p>
+    </section>
+    <section><h2>5. Transfers and limited use</h2>
+      <p>Rook communicates with the connected email provider to read authorized data and carry out approved operations. A confirmed outgoing message is submitted to the provider for delivery to the reviewed recipients. Selected mail information may also be shared with an agent under the specific grant described above.</p>
+      <p>Opening external links, loading remote email resources, or using optional services can contact other operators. Their handling of information is governed by their own applicable terms and privacy practices.</p>
+      <p>Google-derived data is used for the owner-facing communication features described here. Rook does not sell mailbox data, use it for advertising, or train general-purpose AI models on it. Use and transfer of Google information are subject to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+    </section>
+    <section id="control"><h2>6. Retention, revocation and removal</h2>
+      <p>Rook retains local mail and workflow records so the owner can use the client and maintain continuity. Records remain until removed by the relevant application controls or deliberate maintenance of the installation and its backups; there is no blanket automatic deletion period promised here.</p>
+      <p>Disconnecting an account stops its future synchronization and removes its saved provider credentials locally. <strong>Disconnecting does not delete retained mail, drafts or outcomes.</strong> Revoking access through <a href="https://myaccount.google.com/connections">Google Account connections</a> prevents further access under that grant but does not erase existing local copies.</p>
+      <p>The owner can pause organization, disable local AI processing and revoke agent grants independently. Previously created drafts or other retained records may remain. Removing all copies requires reviewing the host database, trusted-device caches, downloads, backups, and any separately authorized agent’s retained data.</p>
+    </section>
+    <section><h2>7. This information site and contact</h2>
+      <p>These static pages contain no signup form, analytics script, advertising, mailbox content or credential collection. These static pages are hosted on GitHub Pages, which may process ordinary HTTP request logs (such as IP address and user agent) required to deliver static files over HTTPS.</p>
+      <p>Rook is privately operated by its sole owner. Support and privacy questions should use the existing contact channel with that operator. Privacy or support inquiries regarding this personal installation may be sent to <a href="mailto:hello@kngx.xyz">hello@kngx.xyz</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Rook Mail · Personal installation<br>Effective December 29, 2026 · Contact: hello@kngx.xyz</p><nav aria-label="Information"><a href="index.html">Home</a><a href="terms.html">Terms</a></nav></footer>
+</body>
+</html>
